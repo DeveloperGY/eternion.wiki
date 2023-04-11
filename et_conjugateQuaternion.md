@@ -4,7 +4,7 @@ Quat et_conjugateQuaternion(Quat q);
 ```
 
 ## Description
-Returns the conjugate of the specified quaternion. This function is mainly used internally but is left in the api in case you need it.
+Returns the conjugate of the specified quaternion.
 
 ## Example
 ```c++
