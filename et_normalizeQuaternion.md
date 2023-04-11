@@ -4,7 +4,7 @@ Quat et_normalizeQuaternion(Quat q);
 ```
 
 ## Description
-Returns the normalized version of the quaternion.
+Returns the normalized version of the quaternion.  
 This is **NOT** the norm of the quaternion, that would be
 ```c++
 float et_norm(Quat q);
