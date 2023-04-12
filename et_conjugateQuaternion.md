@@ -8,7 +8,7 @@ Quat et_conjugateQuaternion(Quat q);
 `Quat`: The conjugate of the specified quaternion
 
 ## Description
-Returns the conjugate of the specified quaternion.
+Calculates and returns the conjugate of the specified quaternion.
   
 ## Uses
 The conjugate of a quaternion can be used to find the inverse of the original quaternion, which is used in rotating a pure quaternions (vectors). It can also be used to find the unit quaternion (q = 1)
