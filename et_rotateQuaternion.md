@@ -15,7 +15,7 @@ Rotates a vector(a quaternion with a 0 for its scalar value) by a quaternion and
   
 Due to the non-communitive nature of quaternions, q has to be the vector and r is the rotation quaternion.
 
-## Use
+## Uses
 This is used to rotate a vector by the rotation defined by the specified quaternion.
 
 ## Example
