@@ -16,7 +16,8 @@ Generates a quaternion based upon angle axis representation specified.
   
 ### Warning !!!
 **DO NOT** generate a quaternion with `x=0` `y=0` `z=0`  
-This will lead to a divide by zero error and you will not be able to rotate anything with the resulting quaternion.  
+This will lead to the zero element which will not be able to rotate and can lead to a divide by zero error.
+
 To generate a quaternion that represents the default orientation do:
 ```c++
 et_genQuaternion(0, 1, 0, 0);
