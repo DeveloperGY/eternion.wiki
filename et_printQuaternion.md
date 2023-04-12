@@ -14,7 +14,7 @@ prints a quaternion to stdout in the format of
 `"q: q.w + q.i + q.j + q.k\n"`
 
 ## Uses
-This is used for an easy way to view the contents of your quaternions
+This is used as an easy way to view the contents of your quaternions
 
 ## Example
 ```c++
