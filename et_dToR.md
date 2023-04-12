@@ -11,6 +11,9 @@ float et_dToR(float a);
 ## Description
 Converts an angle in degrees to an angle in radians.
 
+## Uses
+Converting degrees to radians, just as it says in the description
+
 ## Example
 ```c++
 float degrees = 15.0f;
