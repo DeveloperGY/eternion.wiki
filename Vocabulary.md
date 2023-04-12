@@ -1,3 +1,5 @@
+Here are some terms that relate to quaternions that might be used throughout the wiki.  
+Don't worry if you don't understand some of it as it isn't relevant to using the library, only to understanding the code behind it.
 
 | Term | Definition|
 | :---: | :---: |
