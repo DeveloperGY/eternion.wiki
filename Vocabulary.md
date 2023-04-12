@@ -5,7 +5,7 @@ The order of the terms are not in true alphabetical order, but are grouped. For 
   
 | Term | Definition|
 | :---: | :---: |
-| `Quaternion` | $q = a + bi + cj + dk$ where $a$ is the angle of rotation and $bi + cj + dk$ is a vector representing the axis of rotation, given $i^2 = j^2 = k^2 = ijk = -1$|
+| `Quaternion` | quaternion $q = a + bi + cj + dk$ is a point in 4D space on a 4D sphere centered at the origin with radius of 1 |
 | - |  - |
 | `Norm` | The norm represents the magnitude of the quaternion $\|q\| = \sqrt{a^2+b^2+c^2+d^2}$ |
 | `Quaternion` | $q = a + bi + cj + dk$ where $a$ is the angle of rotation and $bi + cj + dk$ is a vector representing the axis of rotation, given $i^2 = j^2 = k^2 = ijk = -1$|
