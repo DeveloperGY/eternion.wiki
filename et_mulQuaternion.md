@@ -3,10 +3,16 @@
 Quat et_mulQuaternion(Quat q, Quat r);
 ```
 
+### Parameters
+
+### Return Value
+
 ## Description
 Multiplies two quaternions together, effectively combining their rotation.  
   
 Because quaternion multiplication is not commutative, this function explicitly multiplies with `q` on the right and `r` ont he left.
+
+## Uses
 
 ## Example
 ```c++
