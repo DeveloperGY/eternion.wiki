@@ -7,9 +7,9 @@ The order of the terms are not in true alphabetical order, but are grouped. For 
 | :---: | :---: |
 | `Quaternion` | $q = a + bi + cj + dk$ where $a$ is the angle of rotation and $bi + cj + dk$ is a vector representing the axis of rotation, given $i^2 = j^2 = k^2 = ijk = -1$|
 | - |  - |
-| Norm | WIP |
+| `Norm` | The norm represents the magnitude of the quaternion $\|q\| = \sqrt{a^2+b^2+c^2+d^2}$ |
 | `Quaternion` | $q = a + bi + cj + dk$ where $a$ is the angle of rotation and $bi + cj + dk$ is a vector representing the axis of rotation, given $i^2 = j^2 = k^2 = ijk = -1$|
 | `Conjugate Quaternion` | Given $q = a + bi + cj + dk$, the conjugate of $q$ would be $q' = a - bi - cj - dk$ |
 | `Inverse Quaternion` | The inverse of quaternion $q$ (denoted by $q^{-1}$), when multiplied by $q$ returns the identity quaternion |
 | `Pure Quaternion` / `Vector` | A form of quaternion where $q=0+bi+cj+dj$ |
-| `Unit Quaternion` | A quaternion where $\sqrt{a^2 + b^2 + c^2 + d^2} = 1$ |
+| `Unit Quaternion` | A quaternion whose norm is equal to 1 |
