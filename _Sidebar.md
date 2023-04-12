@@ -1,0 +1,1 @@
+[Vocabulary](https://github.com/DeveloperGY/eternion/wiki/Vocabulary)
