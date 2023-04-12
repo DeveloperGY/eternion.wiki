@@ -13,3 +13,4 @@ The order of the terms are not in true alphabetical order, but are grouped. For 
 | `Inverse Quaternion` | The inverse of quaternion $q$ (denoted by $q^{-1}$), when multiplied by $q$ returns the identity quaternion |
 | `Pure Quaternion` / `Vector` | A form of quaternion where $q=0+bi+cj+dj$ |
 | `Unit Quaternion` | A quaternion whose norm is equal to 1 |
+| `Zero Element Quaternion` | A quaternion such that $q=0+0i+0j+0k$ |
