@@ -3,10 +3,20 @@
 Quat et_rotateQuaternion(Quat q, Quat r);
 ```
 
+### Parameters
+`Quat q`: The vector to rotate  
+`Quat r`: The quaternion that defines the rotation
+
+### Return Value
+`Quat`: The rotated vector
+
 ## Description
 Rotates a vector(a quaternion with a 0 for its scalar value) by a quaternion and returns the resulting vector (again, a quaternion with a 0 for its scalar value)
   
 Due to the non-communitive nature of quaternions, q has to be the vector and r is the rotation quaternion.
+
+## Use
+This is used to rotate a vector by the rotation defined by the specified quaternion.
 
 ## Example
 ```c++
