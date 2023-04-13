@@ -4,7 +4,7 @@ et_Vector3f et_rotateVector3f(et_Vector3f v, et_Quat q);
 ```
 
 ### Parameters
-`et_Vector3f v`: The vector to rotate
+`et_Vector3f v`: The vector to rotate  
 `et_Quat q`: The quaternion defining the desired rotation
 
 ### Return Value
