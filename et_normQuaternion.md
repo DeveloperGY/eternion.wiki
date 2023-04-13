@@ -1,10 +1,10 @@
 ## Signature
 ```c++
-float et_normQuaternion(Quat q);
+float et_normQuaternion(et_Quat q);
 ```
 
 ### Parameters
-`Quat q`: The quaternion to calculate the norm of
+`et_Quat q`: The quaternion to calculate the norm of
 
 ### Return Value
 `float`: The norm of the specified quaternion
@@ -13,7 +13,7 @@ float et_normQuaternion(Quat q);
 This function returns the norm value of the specified quaternion.  
 This is **NOT** the normalized quaternion, that would be returned by
 ```c++
-Quat et_normalizeQuaternion(Quat q);
+et_Quat et_normalizeQuaternion(et_Quat q);
 ```
 
 ## Uses
@@ -21,6 +21,6 @@ The norm is used in calculating the inverse quaternion or normalizing a quaterni
 
 ## Example
 ```c++
-Quat q = et_genQuaternion(0, 1, 0, 0);
+et_Quat q = et_genQuaternion(0, et_genVec3f(1, 0, 0));
 float q_norm = et_normQuaternion(q);
 ```
