@@ -1,10 +1,10 @@
 ## Signature
 ```c++ 
-void et_printQuaternion(Quat q)
+void et_printQuaternion(et_Quat q)
 ```
 
 ### Parameters
-`Quat q`: The quaternion to be printed
+`et_Quat q`: The quaternion to be printed
 
 ### Return Value
 `void`
@@ -18,6 +18,6 @@ This is used as an easy way to view the contents of your quaternions
 
 ## Example
 ```c++
-Quat q = {0, 1, 0, 0};
+et_Quat q = et_genQuaternion(0, et_genVec3f(1, 0, 0));
 et_printQuaternion(q); // prints "q: 0 + 1i + 0j + 0k\n"
 ```
