@@ -1,11 +1,11 @@
 ## Declaration
 ```c
-typedef struct s_Vector3f
+typedef struct s_Vec3f
 {
     float x;
     float y;
     float z;
-} et_Vector3f;
+} et_Vec3f;
 ```
 
 ### Members
@@ -14,4 +14,4 @@ typedef struct s_Vector3f
 `float z`: The z component of the vector
 
 ## Description
-et_Vector3f represents a generic vector in 3D space
+et_Vec3f represents a generic vector in 3D space
