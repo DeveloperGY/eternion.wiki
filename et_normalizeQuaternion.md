@@ -1,19 +1,19 @@
 ## Signature
 ```c++
-Quat et_normalizeQuaternion(Quat q);
+et_Quat et_normalizeQuaternion(et_Quat q);
 ```
 
 ### Parameters
-`Quat q`: The quaternion to normalize
+`et_Quat q`: The quaternion to normalize
 
 ### Return Value
-`Quat`: The normalized version of the specified quaternion
+`et_Quat`: The normalized version of the specified quaternion
 
 ## Description
 Returns the normalized version of the quaternion.  
 This is **NOT** the norm of the quaternion, that would be returned by
 ```c++
-float et_norm(Quat q);
+float et_normQuaternion(et_Quat q);
 ```
 
 ## Uses
@@ -21,6 +21,6 @@ The normalized quaternion is used to make sure that when rotating a vector, it r
 
 ## Example
 ```c++
-Quat q = {0, 3, 4, 5} // initialized this way to represent a vector with a quaternion
-Quat r = et_normalizeQuaternion(q);
+et_Quat q = et_genQuaternion(0, et_genVec3f(3, 4, 5));
+et_Quat r = et_normalizeQuaternion(q);
 ```
