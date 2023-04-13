@@ -1,6 +1,6 @@
 ## Signature
 ```c++
-float et_norm(Quat q);
+float et_normQuaternion(Quat q);
 ```
 
 ### Parameters
@@ -22,5 +22,5 @@ The norm is used in calculating the inverse quaternion or normalizing a quaterni
 ## Example
 ```c++
 Quat q = et_genQuaternion(0, 1, 0, 0);
-float q_norm = et_norm(q);
+float q_norm = et_normQuaternion(q);
 ```
