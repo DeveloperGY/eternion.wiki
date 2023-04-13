@@ -9,8 +9,8 @@ typedef struct s_Vector3f
 ```
 
 ### Members
-`float x`: The x component of the vector
-`float y`: The y component of the vector
+`float x`: The x component of the vector  
+`float y`: The y component of the vector  
 `float z`: The z component of the vector
 
 ## Description
