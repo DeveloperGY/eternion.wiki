@@ -4,7 +4,7 @@ et_Quat et_mulQuaternion(et_Quat l, et_Quat r);
 ```
 
 ### Parameters  
-`et_Quat l`: The quaternion on the left
+`et_Quat l`: The quaternion on the left  
 `et_Quat r`: The quaternion on the right
 
 ### Return Value
