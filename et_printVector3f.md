@@ -1,10 +1,10 @@
 ## Signature
 ```c++
-void et_printVector3f(et_Vector3f v);
+void et_printVec3f(et_Vec3f v);
 ```
 
 ### Parameters
-`et_Vector3f v`: The vector to print
+`et_Vec3f v`: The vector to print
 
 ### Return Value
 `void`
@@ -18,6 +18,6 @@ This is used as an easy way to view the contents of your vectors
 
 ## Example
 ```c++
-et_Vector3f vec = et_genVec(3, 4, 5);
-et_printVector3f(vec); // prints "v: (3, 4, 5)"
+et_Vec3f vec = et_genVec3f(3, 4, 5);
+et_printVec3f(vec); // prints "v: (3, 4, 5)"
 ```
