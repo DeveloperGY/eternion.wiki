@@ -1,11 +1,11 @@
 ## Signature
 ```c++
-Quat et_conjugateQuaternion(Quat q);
+et_Quat et_conjugateQuaternion(et_Quat q);
 ```
 ### Parameters
-`Quat q`: The quaternion to calculate the conjugate of
+`et_Quat q`: The quaternion to calculate the conjugate of
 ### Return Value
-`Quat`: The conjugate of the specified quaternion
+`et_Quat`: The conjugate of the specified quaternion
 
 ## Description
 Calculates and returns the conjugate of the specified quaternion.
@@ -15,6 +15,6 @@ The conjugate of a quaternion can be used to find the inverse of the original qu
   
 ## Example
 ```c++
-Quat q = et_genQuaternion(0, 1, 0, 0);
-Quat r = et_conjugateQuaternion(q);
+et_Quat q = et_genQuaternion(0, 1, 0, 0);
+et_Quat r = et_conjugateQuaternion(q);
 ```
