@@ -1,13 +1,13 @@
 ## Signature
 ```c++
-Quat et_inverseQuaternion(Quat q);
+et_Quat et_inverseQuaternion(et_Quat q);
 ```
 
 ### Parameters
-`Quat q`: The quaternion to calculate the inverse of
+`et_Quat q`: The quaternion to calculate the inverse of
 
 ### Return Value
-`Quat`: The inverse of the specified quaternion
+`et_Quat`: The inverse of the specified quaternion
 
 ## Description
 Returns the inverse of the specified quaternion.
@@ -17,7 +17,7 @@ The inverse quaternion is used to undo the extra scaling done when rotating a ve
 
 ## Example
 ```c++
-Quat q = et_genQuaternion(0, 3, 4, 5);
-Quat r = et_inverseQuaternion(q);
+et_Quat q = et_genQuaternion(0, et_genVec3f(3, 4, 5));
+et_Quat r = et_inverseQuaternion(q);
 // et_mulQuaternion(q, r) would return the unit quaternion
 ```
