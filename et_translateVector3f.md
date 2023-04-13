@@ -4,7 +4,7 @@ et_Vector3f et_rotateVector3f(et_Vector3f v, et_Vector3f w);
 ```
 
 ### Parameters
-`et_Vector3f v`: The vector to translate
+`et_Vector3f v`: The vector to translate  
 `et_Vector3f w`: The vector to translate by
 
 ### Return Value
