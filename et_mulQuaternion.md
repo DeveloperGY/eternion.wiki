@@ -1,19 +1,19 @@
 ## Signature
 ```c++
-et_Quat et_mulQuaternion(et_Quat q, et_Quat r);
+et_Quat et_mulQuaternion(et_Quat l, et_Quat r);
 ```
 
-### Parameters
-`et_Quat q`: The quaternion on the left  
+### Parameters  
+`et_Quat l`: The quaternion on the left
 `et_Quat r`: The quaternion on the right
 
 ### Return Value
-`et_Quat`: The resulting quaternion of multiplying `q` and `r`
+`et_Quat`: The resulting quaternion of multiplying `l` and `r`
 
 ## Description
 Multiplies two quaternions together, effectively combining their rotation.  
   
-Because quaternion multiplication is not commutative, this function explicitly multiplies with `q` on the right and `r` on the left.
+Because quaternion multiplication is not commutative, this function explicitly multiplies with `r` on the right and `l` on the left.
 
 ## Uses
 The multiplication of two quaternions is the same as combining their rotations into a single quaternion. This is used in the rotation of a vector by a quaternion.
