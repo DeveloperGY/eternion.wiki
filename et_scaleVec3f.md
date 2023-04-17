@@ -1,6 +1,6 @@
 ## Signature
 ```c++
-et_Vec3f et_sclaeVec3f(et_Vec3f v, float s);
+et_Vec3f et_scaleVec3f(et_Vec3f v, float s);
 ```
 
 ### Parameters
